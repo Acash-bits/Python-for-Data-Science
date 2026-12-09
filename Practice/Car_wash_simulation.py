@@ -8,7 +8,7 @@ cars = ['Honda', 'Tesla', 'Toyota', 'Audi' , 'BMW' , 'Mini Cooper',
 
 cars_waiting = ['Lexus', 'Rolls Royce', 'Innova', 'Thar', 'Jeep']
 
-# Creating queue using deque
+# Creating queue by converting cars list into dequeue object
 queue = deque(cars)
 
 for car in cars_waiting:
