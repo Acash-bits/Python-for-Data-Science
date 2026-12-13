@@ -15,4 +15,4 @@ for w in doc:
         except ValueError:
             pass
         print(head_lefts[:i0+1])
-        print(doc[w.i+i0 +1-1])
+        print(doc[w.i+i0 +1-i1])
