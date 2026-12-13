@@ -13,6 +13,6 @@ for w in doc:
         try:
             i1 = noun.index(1)+1
         except ValueError:
-            pass
+            pass # no noun in this run, move to next w
         print(head_lefts[:i0+1])
         print(doc[w.i+i0 +1-i1])
