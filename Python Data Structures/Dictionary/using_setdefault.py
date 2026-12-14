@@ -1,6 +1,5 @@
 # Using setdefault() method on a predefined dictionary
 
-
 car = {
     'brand': 'Volkswagen',
     'style': 'Sedan',
